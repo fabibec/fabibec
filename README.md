@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Fabi</h1>
-<h3 align="center">M.Sc. Computer Science student (AI & Data Science) at OTH Regensburg · dual student at BSH Hausgeräte</h3>
+<h3 align="center">M.Sc. Computer Science student (AI & Data Science) at OTH Regensburg · dual student at BSH Home Appliances</h3>
 
 ## About me
 
-- 🎓 **Now:** M.Sc. Computer Science, specialization AI & Data Science, at OTH Regensburg, as an integrated degree program with **BSH Hausgeräte**
+- 🎓 **Now:** M.Sc. Computer Science, specialization AI & Data Science, at OTH Regensburg, as an integrated degree program with **BSH Home Appliances**
 - 💼 **Until 09/2026:** AI & Digitalisation Specialist at **BMW Group**
 - 🎓 **Until 03/2026:** B.Sc. Technical Computer Science at OTH Regensburg (integrated degree program with BMW)
 - 🔬 **Interests:** efficient AI/ML, from running models on embedded systems to ML infrastructure and custom accelerators
